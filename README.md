@@ -4,6 +4,10 @@ A C++ experiment comparing scheduling algorithms for jobs whose processing times
 
 Includes an exhaustive exact solver, two implementations of Ibarra-Kim scheduling heuristics, and Eric Popelka's experimental search heuristic. It illustrates the tradeoff between solution quality and computation time.
 
+[Project summary (PDF)](docs/makespan-scheduling-summary.pdf) · [Archived write-up draft (PDF)](docs/historical-report-draft.pdf)
+
+The archived PDF is a five-page draft that ends mid-proof. The summary describes the restored project; the more extensive historical LaTeX source remains available under `docs/`.
+
 ## Build, test, and run
 
 Requires a C++11 compiler, Make, and Python 3 for the test runner.
