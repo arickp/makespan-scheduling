@@ -4,9 +4,9 @@ A C++ experiment comparing scheduling algorithms for jobs whose processing times
 
 Includes an exhaustive exact solver, two implementations of Ibarra-Kim scheduling heuristics, and Eric Popelka's experimental search heuristic. It illustrates the tradeoff between solution quality and computation time.
 
-[Project summary (PDF)](docs/makespan-scheduling-summary.pdf) · [Archived write-up draft (PDF)](docs/historical-report-draft.pdf)
+[Full write-up (PDF)](docs/historical-report.pdf)
 
-The archived PDF is a five-page draft that ends mid-proof. The summary describes the restored project; the more extensive historical LaTeX source remains available under `docs/`.
+The complete LaTeX report includes the Ibarra-Kim analysis, experimental results, bibliography, and C++ code appendices. Historical prose and measurements are preserved; the appendices include the restored repository sources.
 
 ## Build, test, and run
 
@@ -41,7 +41,15 @@ Restoration adds a portable Makefile, positive-dimension validation, optional se
 
 ## Historical report
 
-[Report source](docs/historical-report.tex) and [references](docs/references.bib) explain the original investigation. The report's empirical results belong to the historical experiment; they have not been remeasured on current hardware. Optional LaTeX compilation from `docs/` requires the packages listed in the source, including the external `pseudocode` package (not vendored or relicensed here) and is separate from the code build. The algorithm names identify implementations studied in the report rather than independently verified reproductions of every theoretical guarantee.
+[Full write-up (PDF)](docs/historical-report.pdf), [LaTeX source](docs/historical-report.tex), and [references](docs/references.bib) document the original investigation. The empirical results belong to the historical experiment and have not been remeasured on current hardware. The algorithm names identify implementations studied in the report rather than independently verified reproductions of every theoretical guarantee.
+
+To rebuild the full PDF, install Tectonic and run:
+
+```sh
+./scripts/build_report.sh
+```
+
+Tectonic downloads its LaTeX packages and fonts on the first run, including the external `pseudocode` package. These dependencies retain their own licenses. The script compiles the bibliography, writes intermediate files under `build/report/`, and updates `docs/historical-report.pdf`. Report compilation is separate from the software build and tests.
 
 ## License
 
